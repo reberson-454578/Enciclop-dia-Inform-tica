@@ -1,0 +1,1296 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Enciclopédia didática de informática para estudantes: hardware, software, redes, segurança, atalhos e história do computador."
+    />
+    <title>Informática — O Mundo do Computador</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ================= OVERLAY DE ENTRADA ================= -->
+    <div id="intro-overlay" aria-hidden="true">
+      <span class="intro-mascot"><i class="fa-solid fa-robot"></i></span>
+      <p class="intro-title">Informática</p>
+      <p class="intro-subtitle">O mundo do computador está ao seu alcance</p>
+      <div class="intro-dots"><span></span><span></span><span></span></div>
+    </div>
+
+    <!-- ================= CABEÇALHO ================= -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#inicio" class="logo">
+          <span class="logo-icon"><i class="fa-solid fa-laptop"></i></span>
+          <span>
+            Informática
+            <small>O mundo do computador</small>
+          </span>
+        </a>
+
+        <nav class="main-nav" id="mainNav">
+          <a href="#introducao">Introdução</a>
+          <a href="#historia">História</a>
+          <a href="#hardware">Hardware</a>
+          <a href="#software">Software</a>
+          <a href="#so">Sistemas Op.</a>
+          <a href="#redes">Redes</a>
+          <a href="#seguranca">Segurança</a>
+          <a href="#atalhos">Atalhos</a>
+          <a href="#curiosidades">Curiosidades</a>
+          <a href="#glossario">Glossário</a>
+          <a href="#quiz">Quiz</a>
+        </nav>
+
+        <div class="header-tools">
+          <div class="search-wrap">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="Buscar..."
+              aria-label="Buscar no site"
+            />
+          </div>
+          <button class="icon-btn" id="themeToggle" aria-label="Alternar tema">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <button class="icon-btn burger" id="burger" aria-label="Abrir menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <div class="hero" id="inicio">
+      <span class="mascot" aria-hidden="true"
+        ><i class="fa-solid fa-robot"></i
+      ></span>
+      <div class="hero-badge">
+        <i class="fa-solid fa-star"></i> Uma enciclopédia criada com carinho
+        para você aprender
+      </div>
+      <h1>O mundo do computador está<br />ao seu alcance</h1>
+      <p class="lead">
+        Bem-vindo! Aqui você vai descobrir como funciona um computador por
+        dentro, aprender sobre programas, redes, segurança na internet, os
+        atalhos que vão te deixar mais ágil e muito mais. Tudo explicado de um
+        jeito simples, para qualquer idade.
+      </p>
+      <div class="hero-cta">
+        <a href="#introducao" class="btn btn-primary">Começar a explorar →</a>
+        <a href="#quiz" class="btn btn-ghost"
+          ><i class="fa-solid fa-bullseye"></i> Testar o que sei</a
+        >
+      </div>
+
+      <div class="quick-grid">
+        <a href="#hardware" class="quick-card"
+          ><span class="emoji"><i class="fa-solid fa-laptop"></i></span
+          ><strong>Hardware</strong><span>As peças do PC</span></a
+        >
+        <a href="#software" class="quick-card"
+          ><span class="emoji"><i class="fa-solid fa-puzzle-piece"></i></span
+          ><strong>Software</strong><span>Programas e apps</span></a
+        >
+        <a href="#so" class="quick-card"
+          ><span class="emoji"><i class="fa-brands fa-windows"></i></span
+          ><strong>Sistemas</strong><span>Windows, Linux, Mac</span></a
+        >
+        <a href="#redes" class="quick-card"
+          ><span class="emoji"><i class="fa-solid fa-globe"></i></span
+          ><strong>Redes</strong><span>Como a internet funciona</span></a
+        >
+        <a href="#seguranca" class="quick-card"
+          ><span class="emoji"><i class="fa-solid fa-shield"></i></span
+          ><strong>Segurança</strong><span>Se proteger online</span></a
+        >
+        <a href="#atalhos" class="quick-card"
+          ><span class="emoji"><i class="fa-solid fa-keyboard"></i></span
+          ><strong>Atalhos</strong><span>Comandos do Windows</span></a
+        >
+      </div>
+    </div>
+
+    <main>
+      <!-- ================= INTRODUÇÃO ================= -->
+      <section class="topic" id="introducao">
+        <header>
+          <div class="icon coral"><i class="fa-solid fa-book"></i></div>
+          <div>
+            <h2>O que é Informática?</h2>
+            <p class="section-subtitle">
+              Uma ponte entre pessoas, informação e máquinas.
+            </p>
+          </div>
+        </header>
+
+        <p>
+          A palavra <strong>informática</strong> nasceu da junção de duas
+          outras: <em>informação</em> e <em>automática</em>. Ou seja, é a
+          ciência que estuda como tratar a informação de forma automática,
+          usando máquinas — principalmente o computador.
+        </p>
+        <p>
+          Pense assim: quando você digita uma mensagem no celular, vê um vídeo
+          no YouTube, imprime uma atividade ou consulta a previsão do tempo,
+          tudo isso envolve informática. Os computadores recebem dados
+          (entrada), processam esses dados e devolvem um resultado (saída). É
+          esse ciclo — entrada, processamento e saída — que está por trás de
+          quase tudo que chamamos de "tecnologia".
+        </p>
+
+        <div class="grid-3" style="margin-top: 1rem">
+          <div class="concept-card">
+            <span class="pill">Entrada</span>
+            <h4>
+              <i class="fa-solid fa-arrow-right-to-bracket"></i> Dados que
+              chegam
+            </h4>
+            <p>
+              Teclado, mouse, microfone, câmera, toque na tela. Tudo que você
+              "dá" para o computador entender.
+            </p>
+          </div>
+          <div class="concept-card">
+            <span class="pill">Processamento</span>
+            <h4><i class="fa-solid fa-gears"></i> Pensamento da máquina</h4>
+            <p>
+              O computador transforma os dados em informação útil usando o
+              processador e a memória.
+            </p>
+          </div>
+          <div class="concept-card">
+            <span class="pill">Saída</span>
+            <h4>
+              <i class="fa-solid fa-arrow-right-from-bracket"></i> Resposta
+            </h4>
+            <p>
+              Monitor, impressora, caixa de som: são as formas do computador
+              mostrar o que ele fez.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= HISTÓRIA ================= -->
+      <section class="topic" id="historia">
+        <header>
+          <div class="icon yellow"><i class="fa-solid fa-scroll"></i></div>
+          <div>
+            <h2>Linha do Tempo da Informática</h2>
+            <p class="section-subtitle">
+              Dos ábacos aos smartphones: uma viagem de milhares de anos.
+            </p>
+          </div>
+        </header>
+
+        <div class="timeline">
+          <div class="tl-item">
+            <span class="year">~2.700 a.C.</span>
+            <h4>O Ábaco</h4>
+            <p>
+              A primeira "máquina" de calcular. Usado por sumérios, chineses e
+              vários outros povos para fazer contas. Ainda é ensinado em muitas
+              escolas.
+            </p>
+          </div>
+          <div class="tl-item">
+            <span class="year">1642</span>
+            <h4>Pascalina</h4>
+            <p>
+              O matemático Blaise Pascal cria uma máquina mecânica que soma e
+              subtrai. Um enorme avanço para a época!
+            </p>
+          </div>
+          <div class="tl-item">
+            <span class="year">1837</span>
+            <h4>Máquina Analítica</h4>
+            <p>
+              Charles Babbage projeta um computador mecânico programável. Ada
+              Lovelace escreve o que é considerado o primeiro algoritmo da
+              história.
+            </p>
+          </div>
+          <div class="tl-item">
+            <span class="year">1945</span>
+            <h4>ENIAC</h4>
+            <p>
+              Primeiro computador eletrônico de grande porte. Pesava 30
+              toneladas e ocupava uma sala inteira. Usava válvulas enormes!
+            </p>
+          </div>
+          <div class="tl-item">
+            <span class="year">1971</span>
+            <h4>Microprocessador Intel 4004</h4>
+            <p>
+              Um chip minúsculo com o poder de um computador. Começa a era dos
+              computadores pessoais.
+            </p>
+          </div>
+          <div class="tl-item">
+            <span class="year">1981</span>
+            <h4>IBM PC</h4>
+            <p>
+              O computador pessoal chega aos lares e escritórios. Começa a
+              popularização dos PCs.
+            </p>
+          </div>
+          <div class="tl-item">
+            <span class="year">1991</span>
+            <h4>A Web é liberada</h4>
+            <p>
+              Tim Berners-Lee disponibiliza a World Wide Web ao público. A
+              internet, que já existia, vira um lugar com "sites".
+            </p>
+          </div>
+          <div class="tl-item">
+            <span class="year">2007</span>
+            <h4>Primeiro iPhone</h4>
+            <p>
+              O smartphone moderno nasce e transforma completamente como usamos
+              a tecnologia — agora cabe no bolso.
+            </p>
+          </div>
+          <div class="tl-item">
+            <span class="year">2022+</span>
+            <h4>Era da Inteligência Artificial</h4>
+            <p>
+              IAs generativas como o Claude e o ChatGPT começam a conversar com
+              as pessoas, escrever textos, criar imagens e ajudar em quase tudo.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= HARDWARE ================= -->
+      <section class="topic" id="hardware">
+        <header>
+          <div class="icon blue"><i class="fa-solid fa-computer"></i></div>
+          <div>
+            <h2>Hardware — As Peças do Computador</h2>
+            <p class="section-subtitle">
+              Tudo que você pode tocar: é a parte física da máquina.
+            </p>
+          </div>
+        </header>
+
+        <p>
+          <strong>Hardware</strong> é tudo que é físico no computador: peças,
+          cabos, circuitos, a tela, o teclado... Cada peça tem um trabalho
+          específico, e juntas elas formam o computador funcionando.
+        </p>
+
+        <div class="grid-2" style="margin-top: 1rem">
+          <div class="concept-card">
+            <span class="pill">Cérebro</span>
+            <h4><i class="fa-solid fa-microchip"></i> Processador (CPU)</h4>
+            <p>
+              É o cérebro do computador. Faz as contas, toma decisões e comanda
+              tudo. Quanto mais rápido o processador, mais fluido seu PC fica.
+              Exemplos: Intel Core, AMD Ryzen.
+            </p>
+          </div>
+
+          <div class="concept-card">
+            <span class="pill">Memória rápida</span>
+            <h4><i class="fa-solid fa-bolt"></i> Memória RAM</h4>
+            <p>
+              É a mesa de trabalho do computador: onde ele deixa as coisas que
+              está usando agora. Quando você desliga o PC, a RAM "esquece" tudo.
+              Por isso a gente salva os arquivos!
+            </p>
+          </div>
+
+          <div class="concept-card">
+            <span class="pill">Guarda-coisas</span>
+            <h4><i class="fa-solid fa-hard-drive"></i> HD e SSD</h4>
+            <p>
+              São os armazenamentos de longo prazo: aqui ficam seus arquivos,
+              fotos, programas e o sistema operacional. O <strong>SSD</strong> é
+              bem mais rápido que o <strong>HD</strong>, mas ambos guardam
+              informação mesmo com o PC desligado.
+            </p>
+          </div>
+
+          <div class="concept-card">
+            <span class="pill">Imagem</span>
+            <h4><i class="fa-solid fa-gamepad"></i> Placa de Vídeo (GPU)</h4>
+            <p>
+              Cuida de tudo que aparece na tela. Importantíssima para jogos,
+              edição de vídeo e programas de desenho 3D.
+            </p>
+          </div>
+
+          <div class="concept-card">
+            <span class="pill">Base</span>
+            <h4><i class="fa-solid fa-microchip"></i> Placa-mãe</h4>
+            <p>
+              É onde todas as peças se conectam. Funciona como um tabuleiro que
+              liga CPU, RAM, SSD, placa de vídeo e tudo mais.
+            </p>
+          </div>
+
+          <div class="concept-card">
+            <span class="pill">Energia</span>
+            <h4>
+              <i class="fa-solid fa-battery-full"></i> Fonte de Alimentação
+            </h4>
+            <p>
+              Pega a energia da tomada e distribui para cada peça do computador
+              na voltagem correta. Sem ela, nada liga.
+            </p>
+          </div>
+
+          <div class="concept-card">
+            <span class="pill">Entrada</span>
+            <h4><i class="fa-solid fa-keyboard"></i> Periféricos de Entrada</h4>
+            <p>
+              Teclado, mouse, microfone, webcam, scanner: enviam informação para
+              o computador.
+            </p>
+          </div>
+
+          <div class="concept-card">
+            <span class="pill">Saída</span>
+            <h4><i class="fa-solid fa-print"></i> Periféricos de Saída</h4>
+            <p>
+              Monitor, caixa de som, impressora, fones de ouvido: recebem
+              informação do computador e mostram para nós.
+            </p>
+          </div>
+        </div>
+
+        <h3 style="margin-top: 1.5rem">
+          <i class="fa-solid fa-circle-notch"></i> Como tudo funciona junto?
+        </h3>
+        <p>
+          Quando você abre um programa, o computador pega ele do
+          <strong>SSD/HD</strong>, carrega na <strong>RAM</strong>, e o
+          <strong>processador</strong> começa a executar as instruções. O
+          resultado vai para a <strong>placa de vídeo</strong>, que desenha as
+          imagens no <strong>monitor</strong>. Tudo isso em frações de segundo.
+          Incrível, né?
+        </p>
+      </section>
+
+      <!-- ================= SOFTWARE ================= -->
+      <section class="topic" id="software">
+        <header>
+          <div class="icon green"><i class="fa-solid fa-puzzle-piece"></i></div>
+          <div>
+            <h2>Software — Os Programas</h2>
+            <p class="section-subtitle">
+              A parte que você usa, mas não pode tocar.
+            </p>
+          </div>
+        </header>
+
+        <p>
+          Se hardware é o <em>corpo</em>, o <strong>software</strong> é a
+          <em>alma</em>. São os programas, aplicativos, jogos, navegadores e o
+          próprio sistema operacional. Sem software, o computador é só um monte
+          de peças paradas.
+        </p>
+
+        <div class="grid-3" style="margin-top: 1rem">
+          <div class="concept-card">
+            <span class="pill">Básico</span>
+            <h4><i class="fa-solid fa-computer"></i> Software de sistema</h4>
+            <p>
+              O sistema operacional (Windows, Linux, macOS) e drivers. É a base
+              que faz o hardware funcionar.
+            </p>
+          </div>
+          <div class="concept-card">
+            <span class="pill">Uso diário</span>
+            <h4><i class="fa-solid fa-file"></i> Software aplicativo</h4>
+            <p>
+              Navegador, Word, Excel, calculadora, jogos, apps de chat. Tudo que
+              você usa para realizar tarefas.
+            </p>
+          </div>
+          <div class="concept-card">
+            <span class="pill">Criação</span>
+            <h4>
+              <i class="fa-solid fa-wrench"></i> Software de desenvolvimento
+            </h4>
+            <p>
+              Ferramentas para criar outros softwares, como Visual Studio Code,
+              editores de imagem e compiladores.
+            </p>
+          </div>
+        </div>
+
+        <h3 style="margin-top: 1.3rem">Livre, pago ou em nuvem?</h3>
+        <div class="grid-2">
+          <div class="concept-card">
+            <h4>
+              <i class="fa-solid fa-dollar-sign"></i> Software proprietário
+            </h4>
+            <p>
+              Criado por empresas, geralmente pago. Exemplos: Microsoft Office,
+              Photoshop.
+            </p>
+          </div>
+          <div class="concept-card">
+            <h4>🆓 Software livre / gratuito</h4>
+            <p>
+              De uso livre e muitas vezes com código aberto. Exemplos:
+              LibreOffice, GIMP, VLC, Firefox.
+            </p>
+          </div>
+          <div class="concept-card">
+            <h4><i class="fa-solid fa-cloud"></i> Software em nuvem (SaaS)</h4>
+            <p>
+              Roda pelo navegador, sem instalar. Exemplos: Google Docs, Canva,
+              Gmail.
+            </p>
+          </div>
+          <div class="concept-card">
+            <h4><i class="fa-solid fa-mobile"></i> Aplicativos móveis</h4>
+            <p>
+              Feitos para celulares e tablets. Baixados pelas lojas (Play Store,
+              App Store).
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= SISTEMAS OPERACIONAIS ================= -->
+      <section class="topic" id="so">
+        <header>
+          <div class="icon purple"><i class="fa-brands fa-windows"></i></div>
+          <div>
+            <h2>Sistemas Operacionais</h2>
+            <p class="section-subtitle">
+              O "gerente" que coordena tudo no computador.
+            </p>
+          </div>
+        </header>
+
+        <p>
+          O <strong>Sistema Operacional (SO)</strong> é o software mais
+          importante do computador. Ele controla o hardware, gerencia os
+          arquivos, executa os programas e permite que você interaja com a
+          máquina. É ele que desenha a área de trabalho, organiza as pastas e
+          conversa com o seu teclado, mouse e tudo mais.
+        </p>
+
+        <div class="tabs" role="tablist">
+          <button class="tab-btn active" data-tab="windows">
+            <i class="fa-brands fa-windows"></i> Windows
+          </button>
+          <button class="tab-btn" data-tab="linux">
+            <i class="fa-brands fa-linux"></i> Linux
+          </button>
+          <button class="tab-btn" data-tab="mac">
+            <i class="fa-brands fa-apple"></i> macOS
+          </button>
+          <button class="tab-btn" data-tab="mobile">
+            <i class="fa-solid fa-mobile"></i> Android & iOS
+          </button>
+        </div>
+
+        <div class="tab-panel active" id="tab-windows">
+          <h3>Windows</h3>
+          <p>
+            Criado pela Microsoft em 1985, é o sistema operacional mais usado em
+            computadores pessoais no mundo. É famoso pela facilidade de uso e
+            pela enorme compatibilidade com programas e jogos. Versões
+            importantes: <strong>Windows 95, XP, 7, 10 e 11</strong>.
+          </p>
+          <p>
+            <strong>Boas notícias:</strong> roda Office, quase todos os jogos, e
+            é o SO que a maioria das escolas e empresas usa.
+          </p>
+        </div>
+        <div class="tab-panel" id="tab-linux">
+          <h3>Linux</h3>
+          <p>
+            É um sistema <strong>livre e de código aberto</strong>, criado por
+            Linus Torvalds em 1991. Existem várias "sabores" dele, chamados
+            <em>distribuições</em>: Ubuntu, Mint, Fedora, Debian, entre outros.
+          </p>
+          <p>
+            É gratuito, seguro e roda até em PCs antigos. Muito usado por
+            servidores da internet, programadores e entusiastas.
+          </p>
+        </div>
+        <div class="tab-panel" id="tab-mac">
+          <h3>macOS</h3>
+          <p>
+            Sistema da Apple, feito exclusivamente para os computadores Mac.
+            Conhecido pelo design elegante, boa integração com iPhone e iPad, e
+            popular entre designers, editores de vídeo e músicos.
+          </p>
+        </div>
+        <div class="tab-panel" id="tab-mobile">
+          <h3>Android e iOS</h3>
+          <p>
+            São os sistemas dos celulares. O <strong>Android</strong>, do
+            Google, é baseado no Linux e roda na maioria dos aparelhos. O
+            <strong>iOS</strong>, da Apple, é exclusivo do iPhone. Ambos giram
+            em torno de aplicativos (apps) baixados nas lojas.
+          </p>
+        </div>
+
+        <h3 style="margin-top: 1.3rem">
+          <i class="fa-solid fa-folder"></i> O que o SO faz por você?
+        </h3>
+        <ul style="padding-left: 1.2rem; color: var(--ink-soft)">
+          <li>Organiza seus arquivos em pastas.</li>
+          <li>
+            Controla a memória para vários programas rodarem ao mesmo tempo.
+          </li>
+          <li>Gerencia usuários e senhas.</li>
+          <li>Faz o teclado, mouse, impressora e internet funcionarem.</li>
+          <li>
+            Protege o computador contra falhas e, com antivírus, contra ameaças.
+          </li>
+        </ul>
+      </section>
+
+      <!-- ================= REDES ================= -->
+      <section class="topic" id="redes">
+        <header>
+          <div class="icon teal"><i class="fa-solid fa-globe"></i></div>
+          <div>
+            <h2>Redes e Internet</h2>
+            <p class="section-subtitle">
+              Como os computadores conversam entre si ao redor do mundo.
+            </p>
+          </div>
+        </header>
+
+        <p>
+          Uma <strong>rede</strong> é um conjunto de dispositivos (computadores,
+          celulares, impressoras) conectados entre si para trocar informações. A
+          <strong>internet</strong> é a maior rede do mundo — uma "rede das
+          redes" — que conecta bilhões de aparelhos.
+        </p>
+
+        <div class="grid-3">
+          <div class="concept-card">
+            <span class="pill">Pequena</span>
+            <h4><i class="fa-solid fa-home"></i> LAN</h4>
+            <p>
+              <em>Local Area Network</em>. Rede dentro de uma casa, laboratório
+              ou escola. Seu roteador Wi-Fi forma uma LAN.
+            </p>
+          </div>
+          <div class="concept-card">
+            <span class="pill">Enorme</span>
+            <h4><i class="fa-solid fa-earth-americas"></i> WAN</h4>
+            <p>
+              <em>Wide Area Network</em>. Redes que cobrem cidades, países ou o
+              mundo inteiro. A internet é a WAN das WANs.
+            </p>
+          </div>
+          <div class="concept-card">
+            <span class="pill">Sem fio</span>
+            <h4><i class="fa-solid fa-wifi"></i> Wi-Fi</h4>
+            <p>
+              Conexão sem cabos, por ondas de rádio. Muito prática, mas o sinal
+              enfraquece com a distância e com paredes.
+            </p>
+          </div>
+        </div>
+
+        <h3 style="margin-top: 1.3rem">Termos que você vai ouvir bastante</h3>
+        <div class="grid-2">
+          <div class="concept-card">
+            <h4><i class="fa-solid fa-satellite"></i> IP</h4>
+            <p>
+              Um endereço único de cada dispositivo numa rede. Como o "CEP" do
+              seu computador na internet.
+            </p>
+          </div>
+          <div class="concept-card">
+            <h4><i class="fa-solid fa-link"></i> URL</h4>
+            <p>
+              O endereço de um site — por exemplo,
+              <code>https://wikipedia.org</code>. URL quer dizer "localizador de
+              recurso".
+            </p>
+          </div>
+          <div class="concept-card">
+            <h4><i class="fa-solid fa-envelope"></i> HTTP / HTTPS</h4>
+            <p>
+              Os "idiomas" que os navegadores usam para falar com os sites. O
+              <strong>HTTPS</strong> é a versão segura e criptografada.
+            </p>
+          </div>
+          <div class="concept-card">
+            <h4><i class="fa-solid fa-server"></i> Servidor</h4>
+            <p>
+              Um computador poderoso que fica ligado o tempo todo, atendendo
+              pedidos (ex.: entregando um site quando você acessa).
+            </p>
+          </div>
+          <div class="concept-card">
+            <h4><i class="fa-solid fa-mobile"></i> Cliente</h4>
+            <p>
+              É você! O seu celular ou PC que <em>pede</em> as informações ao
+              servidor.
+            </p>
+          </div>
+          <div class="concept-card">
+            <h4><i class="fa-solid fa-cloud"></i> Nuvem</h4>
+            <p>
+              Forma bonita de dizer "computadores de alguém na internet". Quando
+              você salva no Google Drive, está salvando na nuvem.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= SEGURANÇA ================= -->
+      <section class="topic" id="seguranca">
+        <header>
+          <div class="icon pink"><i class="fa-solid fa-shield"></i></div>
+          <div>
+            <h2>Segurança na Internet</h2>
+            <p class="section-subtitle">
+              Cuidados essenciais para navegar tranquilo.
+            </p>
+          </div>
+        </header>
+
+        <p>
+          A internet é incrível, mas também tem riscos. Assim como na rua,
+          precisamos de atenção. A boa notícia é que, com algumas atitudes
+          simples, você fica muito mais seguro.
+        </p>
+
+        <ul class="safety-list">
+          <li>
+            <div class="bullet"><i class="fa-solid fa-lock"></i></div>
+            <div>
+              <strong>Senhas fortes e diferentes em cada site</strong>
+              <small
+                >Use misturas de letras maiúsculas, minúsculas, números e
+                símbolos. Nunca use "123456" ou o nome do seu cachorro.</small
+              >
+            </div>
+          </li>
+          <li>
+            <div class="bullet"><i class="fa-solid fa-hook"></i></div>
+            <div>
+              <strong>Cuidado com golpes (phishing)</strong>
+              <small
+                >E-mails e mensagens dizendo "seu cartão foi bloqueado" ou "você
+                ganhou um prêmio" quase sempre são armadilhas. Não clique em
+                links estranhos.</small
+              >
+            </div>
+          </li>
+          <li>
+            <div class="bullet"><i class="fa-solid fa-arrows-rotate"></i></div>
+            <div>
+              <strong>Mantenha tudo atualizado</strong>
+              <small
+                >Atualizações corrigem falhas de segurança. Sistema operacional,
+                navegador, antivírus e apps — tudo!</small
+              >
+            </div>
+          </li>
+          <li>
+            <div class="bullet"><i class="fa-solid fa-puzzle-piece"></i></div>
+            <div>
+              <strong>Só instale programas de fontes confiáveis</strong>
+              <small
+                >Baixe da loja oficial (Microsoft Store, Play Store) ou do site
+                do fabricante. Evite "programas crackeados" — são ninhos de
+                vírus.</small
+              >
+            </div>
+          </li>
+          <li>
+            <div class="bullet"><i class="fa-solid fa-ban"></i></div>
+            <div>
+              <strong>Não compartilhe dados pessoais à toa</strong>
+              <small
+                >Endereço, documentos, fotos íntimas e localização são
+                preciosos. Pense duas vezes antes de enviar.</small
+              >
+            </div>
+          </li>
+          <li>
+            <div class="bullet"><i class="fa-solid fa-handshake"></i></div>
+            <div>
+              <strong>Autenticação em dois fatores (2FA)</strong>
+              <small
+                >Ative sempre que possível. É uma camada extra de segurança:
+                além da senha, pede um código do celular.</small
+              >
+            </div>
+          </li>
+          <li>
+            <div class="bullet"><i class="fa-solid fa-hard-drive"></i></div>
+            <div>
+              <strong>Faça backups</strong>
+              <small
+                >Cópias de segurança dos arquivos importantes num pendrive, HD
+                externo ou na nuvem. Seu "eu do futuro" vai agradecer.</small
+              >
+            </div>
+          </li>
+          <li>
+            <div class="bullet"><i class="fa-solid fa-lock"></i></div>
+            <div>
+              <strong>Confira o cadeado do navegador</strong>
+              <small
+                >Antes de inserir senhas ou fazer compras, veja se o site começa
+                com <code>https://</code> e tem o cadeado fechado.</small
+              >
+            </div>
+          </li>
+          <li>
+            <div class="bullet"><i class="fa-solid fa-brain"></i></div>
+            <div>
+              <strong>Desconfie antes de confiar</strong>
+              <small
+                >Se uma oferta parece boa demais para ser verdade, provavelmente
+                não é. Na dúvida, pergunte ao professor!</small
+              >
+            </div>
+          </li>
+        </ul>
+
+        <h3 style="margin-top: 1.3rem">
+          <i class="fa-solid fa-virus"></i> Tipos de ameaças mais comuns
+        </h3>
+        <div class="grid-2">
+          <div class="concept-card">
+            <h4>Vírus</h4>
+            <p>
+              Programa que se espalha entre arquivos e causa danos no
+              computador.
+            </p>
+          </div>
+          <div class="concept-card">
+            <h4>Malware</h4>
+            <p>
+              Nome geral para qualquer programa "do mal": vírus, spyware,
+              ransomware etc.
+            </p>
+          </div>
+          <div class="concept-card">
+            <h4>Ransomware</h4>
+            <p>
+              Sequestra seus arquivos e pede dinheiro (resgate) para liberar.
+              Muito perigoso.
+            </p>
+          </div>
+          <div class="concept-card">
+            <h4>Spyware</h4>
+            <p>
+              Espiona o que você digita e faz no computador, roubando
+              informações.
+            </p>
+          </div>
+          <div class="concept-card">
+            <h4>Phishing</h4>
+            <p>
+              Golpe que se passa por empresas ou pessoas conhecidas para roubar
+              senhas e dados.
+            </p>
+          </div>
+          <div class="concept-card">
+            <h4>Fake news</h4>
+            <p>
+              Notícias falsas que se espalham rápido. Sempre cheque a fonte
+              antes de compartilhar!
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= ATALHOS ================= -->
+      <section class="topic" id="atalhos">
+        <header>
+          <div class="icon sand"><i class="fa-solid fa-keyboard"></i></div>
+          <div>
+            <h2>Atalhos do Windows</h2>
+            <p class="section-subtitle">
+              Decore alguns e vire um(a) ninja do teclado.
+            </p>
+          </div>
+        </header>
+
+        <p>
+          Atalhos são combinações de teclas que executam ações rapidamente, sem
+          precisar do mouse. Economizam muito tempo!
+        </p>
+
+        <h3><i class="fa-solid fa-file"></i> Arquivos e textos</h3>
+        <div class="shortcuts-grid">
+          <div class="shortcut-row">
+            <span class="desc">Copiar</span
+            ><span class="kbd-wrap"
+              ><kbd>Ctrl</kbd><span class="kbd-plus">+</span><kbd>C</kbd></span
+            >
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Colar</span
+            ><span class="kbd-wrap"
+              ><kbd>Ctrl</kbd><span class="kbd-plus">+</span><kbd>V</kbd></span
+            >
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Recortar</span
+            ><span class="kbd-wrap"
+              ><kbd>Ctrl</kbd><span class="kbd-plus">+</span><kbd>X</kbd></span
+            >
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Desfazer</span
+            ><span class="kbd-wrap"
+              ><kbd>Ctrl</kbd><span class="kbd-plus">+</span><kbd>Z</kbd></span
+            >
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Refazer</span
+            ><span class="kbd-wrap"
+              ><kbd>Ctrl</kbd><span class="kbd-plus">+</span><kbd>Y</kbd></span
+            >
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Selecionar tudo</span
+            ><span class="kbd-wrap"
+              ><kbd>Ctrl</kbd><span class="kbd-plus">+</span><kbd>A</kbd></span
+            >
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Salvar</span
+            ><span class="kbd-wrap"
+              ><kbd>Ctrl</kbd><span class="kbd-plus">+</span><kbd>S</kbd></span
+            >
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Imprimir</span
+            ><span class="kbd-wrap"
+              ><kbd>Ctrl</kbd><span class="kbd-plus">+</span><kbd>P</kbd></span
+            >
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Localizar no documento</span
+            ><span class="kbd-wrap"
+              ><kbd>Ctrl</kbd><span class="kbd-plus">+</span><kbd>F</kbd></span
+            >
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Negrito</span
+            ><span class="kbd-wrap"
+              ><kbd>Ctrl</kbd><span class="kbd-plus">+</span><kbd>N</kbd></span
+            >
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Itálico</span
+            ><span class="kbd-wrap"
+              ><kbd>Ctrl</kbd><span class="kbd-plus">+</span><kbd>I</kbd></span
+            >
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Sublinhado</span
+            ><span class="kbd-wrap"
+              ><kbd>Ctrl</kbd><span class="kbd-plus">+</span><kbd>S</kbd></span
+            >
+          </div>
+        </div>
+
+        <h3 style="margin-top: 1.3rem">
+          <i class="fa-brands fa-windows"></i> Windows e janelas
+        </h3>
+        <div class="shortcuts-grid">
+          <div class="shortcut-row">
+            <span class="desc">Abrir menu Iniciar</span
+            ><span class="kbd-wrap"><kbd>⊞ Win</kbd></span>
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Bloquear o computador</span
+            ><span class="kbd-wrap"
+              ><kbd>⊞ Win</kbd><span class="kbd-plus">+</span><kbd>L</kbd></span
+            >
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Mostrar a área de trabalho</span
+            ><span class="kbd-wrap"
+              ><kbd>⊞ Win</kbd><span class="kbd-plus">+</span><kbd>D</kbd></span
+            >
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Abrir Explorador de Arquivos</span
+            ><span class="kbd-wrap"
+              ><kbd>⊞ Win</kbd><span class="kbd-plus">+</span><kbd>E</kbd></span
+            >
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Configurações do Windows</span
+            ><span class="kbd-wrap"
+              ><kbd>⊞ Win</kbd><span class="kbd-plus">+</span><kbd>I</kbd></span
+            >
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Captura de tela (Recorte)</span
+            ><span class="kbd-wrap"
+              ><kbd>⊞ Win</kbd><span class="kbd-plus">+</span><kbd>Shift</kbd
+              ><span class="kbd-plus">+</span><kbd>S</kbd></span
+            >
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Trocar entre janelas abertas</span
+            ><span class="kbd-wrap"
+              ><kbd>Alt</kbd><span class="kbd-plus">+</span><kbd>Tab</kbd></span
+            >
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Fechar janela/programa</span
+            ><span class="kbd-wrap"
+              ><kbd>Alt</kbd><span class="kbd-plus">+</span><kbd>F4</kbd></span
+            >
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Abrir Gerenciador de Tarefas</span
+            ><span class="kbd-wrap"
+              ><kbd>Ctrl</kbd><span class="kbd-plus">+</span><kbd>Shift</kbd
+              ><span class="kbd-plus">+</span><kbd>Esc</kbd></span
+            >
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Encaixar janela à esquerda</span
+            ><span class="kbd-wrap"
+              ><kbd>⊞ Win</kbd><span class="kbd-plus">+</span><kbd>←</kbd></span
+            >
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Encaixar janela à direita</span
+            ><span class="kbd-wrap"
+              ><kbd>⊞ Win</kbd><span class="kbd-plus">+</span><kbd>→</kbd></span
+            >
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Minimizar todas as janelas</span
+            ><span class="kbd-wrap"
+              ><kbd>⊞ Win</kbd><span class="kbd-plus">+</span><kbd>M</kbd></span
+            >
+          </div>
+        </div>
+
+        <h3 style="margin-top: 1.3rem">
+          <i class="fa-solid fa-globe"></i> Navegador
+        </h3>
+        <div class="shortcuts-grid">
+          <div class="shortcut-row">
+            <span class="desc">Nova aba</span
+            ><span class="kbd-wrap"
+              ><kbd>Ctrl</kbd><span class="kbd-plus">+</span><kbd>T</kbd></span
+            >
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Fechar aba atual</span
+            ><span class="kbd-wrap"
+              ><kbd>Ctrl</kbd><span class="kbd-plus">+</span><kbd>W</kbd></span
+            >
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Reabrir aba fechada</span
+            ><span class="kbd-wrap"
+              ><kbd>Ctrl</kbd><span class="kbd-plus">+</span><kbd>Shift</kbd
+              ><span class="kbd-plus">+</span><kbd>T</kbd></span
+            >
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Nova janela anônima</span
+            ><span class="kbd-wrap"
+              ><kbd>Ctrl</kbd><span class="kbd-plus">+</span><kbd>Shift</kbd
+              ><span class="kbd-plus">+</span><kbd>N</kbd></span
+            >
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Atualizar página</span
+            ><span class="kbd-wrap"><kbd>F5</kbd></span>
+          </div>
+          <div class="shortcut-row">
+            <span class="desc">Ir para a barra de endereço</span
+            ><span class="kbd-wrap"
+              ><kbd>Ctrl</kbd><span class="kbd-plus">+</span><kbd>L</kbd></span
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CURIOSIDADES ================= -->
+      <section class="topic" id="curiosidades">
+        <header>
+          <div class="icon coral"><i class="fa-solid fa-lightbulb"></i></div>
+          <div>
+            <h2>Curiosidades e Outros Temas</h2>
+            <p class="section-subtitle">
+              Um pouquinho mais do mundo da informática.
+            </p>
+          </div>
+        </header>
+
+        <div class="grid-2">
+          <div class="concept-card">
+            <h4><i class="fa-solid fa-calculator"></i> Por que 0 e 1?</h4>
+            <p>
+              Os computadores só entendem o sistema binário (0 e 1), porque tudo
+              neles funciona com eletricidade: 0 = desligado, 1 = ligado. Todas
+              as letras, fotos e músicas são, no fundo, sequências de zeros e
+              uns.
+            </p>
+          </div>
+          <div class="concept-card">
+            <h4><i class="fa-solid fa-bug"></i> Por que "bug"?</h4>
+            <p>
+              Em 1947, uma mariposa de verdade travou um computador gigante.
+              Desde então, "bug" (inseto) virou sinônimo de erro no programa.
+            </p>
+          </div>
+          <div class="concept-card">
+            <h4><i class="fa-solid fa-cube"></i> Bit e Byte</h4>
+            <p>
+              Um <strong>bit</strong> é a menor informação: 0 ou 1. Oito bits
+              formam um <strong>byte</strong>, que representa uma letra, um
+              número ou um símbolo.
+            </p>
+          </div>
+          <div class="concept-card">
+            <h4><i class="fa-solid fa-ruler"></i> KB, MB, GB, TB</h4>
+            <p>
+              1 KB ≈ 1.000 bytes · 1 MB ≈ 1.000 KB · 1 GB ≈ 1.000 MB · 1 TB ≈
+              1.000 GB. Cada degrau é muito maior que o anterior!
+            </p>
+          </div>
+          <div class="concept-card">
+            <h4>
+              <i class="fa-solid fa-brain"></i> IA — Inteligência Artificial
+            </h4>
+            <p>
+              São programas que "aprendem" com muitos dados. Respondem
+              perguntas, criam imagens, traduzem línguas e muito mais. Mas
+              atenção: IA não é mágica e pode errar!
+            </p>
+          </div>
+          <div class="concept-card">
+            <h4><i class="fa-solid fa-code"></i> Programação</h4>
+            <p>
+              É a arte de escrever instruções para o computador seguir. Algumas
+              linguagens famosas: <code>Python</code>, <code>JavaScript</code>,
+              <code>Java</code>, <code>C</code>.
+            </p>
+          </div>
+          <div class="concept-card">
+            <h4><i class="fa-solid fa-folder"></i> Extensões de arquivo</h4>
+            <p>
+              As três ou quatro letras depois do ponto dizem o tipo do arquivo:
+              <code>.txt</code> (texto), <code>.jpg</code> (imagem),
+              <code>.mp4</code> (vídeo), <code>.pdf</code> (documento),
+              <code>.html</code> (página web).
+            </p>
+          </div>
+          <div class="concept-card">
+            <h4><i class="fa-solid fa-leaf"></i> E-lixo</h4>
+            <p>
+              Computadores e celulares velhos não podem ir pro lixo comum!
+              Procure pontos de coleta de eletrônicos na sua cidade.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= GLOSSÁRIO ================= -->
+      <section class="topic" id="glossario">
+        <header>
+          <div class="icon blue"><i class="fa-solid fa-book"></i></div>
+          <div>
+            <h2>Glossário Rápido</h2>
+            <p class="section-subtitle">
+              Termos que você vai escutar nas aulas.
+            </p>
+          </div>
+        </header>
+
+        <dl class="glossary-list">
+          <div class="gloss-item">
+            <dt>Algoritmo</dt>
+            <dd>
+              Uma sequência de passos para resolver um problema — como uma
+              receita de bolo.
+            </dd>
+          </div>
+          <div class="gloss-item">
+            <dt>Browser (navegador)</dt>
+            <dd>
+              Programa usado para acessar sites. Ex.: Chrome, Firefox, Edge.
+            </dd>
+          </div>
+          <div class="gloss-item">
+            <dt>Cache</dt>
+            <dd>
+              Memória temporária que guarda dados recentes para acelerar o uso
+              seguinte.
+            </dd>
+          </div>
+          <div class="gloss-item">
+            <dt>Cookie</dt>
+            <dd>
+              Pequeno arquivo que sites guardam no seu navegador (ex.: para
+              lembrar que você está logado).
+            </dd>
+          </div>
+          <div class="gloss-item">
+            <dt>Download</dt>
+            <dd>
+              Baixar — trazer um arquivo da internet para o seu computador.
+            </dd>
+          </div>
+          <div class="gloss-item">
+            <dt>Upload</dt>
+            <dd>Enviar um arquivo do seu computador para a internet.</dd>
+          </div>
+          <div class="gloss-item">
+            <dt>Firewall</dt>
+            <dd>
+              "Parede de fogo" que protege o computador contra conexões
+              suspeitas.
+            </dd>
+          </div>
+          <div class="gloss-item">
+            <dt>Login</dt>
+            <dd>Ato de entrar num sistema com usuário e senha.</dd>
+          </div>
+          <div class="gloss-item">
+            <dt>Pixel</dt>
+            <dd>
+              O pontinho que forma uma imagem digital. Milhares juntos formam a
+              tela.
+            </dd>
+          </div>
+          <div class="gloss-item">
+            <dt>Pen drive</dt>
+            <dd>
+              Pequeno dispositivo de memória portátil para levar arquivos entre
+              computadores.
+            </dd>
+          </div>
+          <div class="gloss-item">
+            <dt>Resolução</dt>
+            <dd>
+              Quantidade de pixels de uma tela ou imagem (ex.: 1920x1080).
+              Quanto maior, mais detalhada.
+            </dd>
+          </div>
+          <div class="gloss-item">
+            <dt>Servidor</dt>
+            <dd>
+              Computador que fornece serviços para outros (ex.: hospeda um
+              site).
+            </dd>
+          </div>
+          <div class="gloss-item">
+            <dt>VPN</dt>
+            <dd>
+              "Rede Privada Virtual" — serviço que cria uma conexão segura entre
+              você e a internet.
+            </dd>
+          </div>
+          <div class="gloss-item">
+            <dt>Wi-Fi</dt>
+            <dd>
+              Tecnologia de rede sem fio usada em casas, escolas e locais
+              públicos.
+            </dd>
+          </div>
+          <div class="gloss-item">
+            <dt>Zip / RAR</dt>
+            <dd>
+              Formatos que "compactam" vários arquivos num só, economizando
+              espaço.
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- ================= QUIZ ================= -->
+      <section class="topic" id="quiz">
+        <header>
+          <div class="icon yellow"><i class="fa-solid fa-bullseye"></i></div>
+          <div>
+            <h2>Quiz Rápido</h2>
+            <p class="section-subtitle">Hora de testar o que você aprendeu!</p>
+          </div>
+        </header>
+
+        <div class="quiz-box" id="quizBox">
+          <div class="quiz-question" id="quizQuestion">
+            Carregando pergunta...
+          </div>
+          <div class="quiz-options" id="quizOptions"></div>
+          <div class="quiz-feedback" id="quizFeedback"></div>
+          <div
+            style="
+              margin-top: 1rem;
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              gap: 0.5rem;
+              flex-wrap: wrap;
+            "
+          >
+            <span
+              id="quizProgress"
+              style="color: var(--muted); font-size: 0.9rem"
+              >Pergunta 1 / 6</span
+            >
+            <button class="btn btn-primary" id="quizNext">
+              Próxima pergunta →
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= RODAPÉ / CRÉDITOS ================= -->
+    <footer class="site-footer">
+      <div class="credit-card">
+        <h3><i class="fa-solid fa-star"></i> Créditos</h3>
+        <p>
+          Este site foi criado com carinho para servir como apoio de estudo aos
+          alunos do laboratório de informática.
+        </p>
+        <p style="margin-top: 0.8rem">Créditos ao criador:</p>
+        <p class="credit-name">Reberson Marques</p>
+        <p class="credit-role">
+          Professor de Informática · Formado em Desenvolvimento de Sistemas
+        </p>
+      </div>
+      <p class="footer-mini">
+        © Informática — O Mundo do Computador · Feito para aprender,
+        compartilhar e crescer juntos <i class="fa-solid fa-leaf"></i>
+      </p>
+    </footer>
+
+    <button class="to-top" id="toTop" aria-label="Voltar ao topo">↑</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
