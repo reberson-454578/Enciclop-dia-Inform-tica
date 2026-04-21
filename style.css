@@ -138,6 +138,12 @@ a {
   pointer-events: none;
 }
 
+@media (prefers-color-scheme: light) {
+  #intro-overlay {
+    background: linear-gradient(135deg, #0f1219 0%, #1a0f2e 50%, #0f1f15 100%);
+  }
+}
+
 #intro-overlay .intro-mascot {
   font-size: 5rem;
   animation:
@@ -145,6 +151,12 @@ a {
     floaty 4s ease-in-out 0.7s infinite;
   opacity: 0;
   transform: scale(0.3);
+  color: #fff;
+  text-shadow:
+    0 0 20px rgba(255, 122, 89, 0.6),
+    0 0 40px rgba(255, 122, 89, 0.3),
+    0 0 60px rgba(124, 92, 255, 0.2);
+  filter: drop-shadow(0 4px 12px rgba(255, 122, 89, 0.4));
 }
 
 #intro-overlay .intro-title {
