@@ -151,7 +151,7 @@ function renderQuiz() {
   quizFeedback.textContent = "";
   answered = false;
   quizProgress.textContent = `Pergunta ${quizIndex + 1} / ${quizData.length}`;
-  quizNext.textContent =
+  quizNext.innerHTML =
     quizIndex === quizData.length - 1
       ? 'Ver resultado <i class="fa-solid fa-checkered-flag"></i>'
       : 'Próxima pergunta <i class="fa-solid fa-arrow-right"></i>';
@@ -210,7 +210,7 @@ function handleNext() {
     else msg = "Relaxa, bora estudar juntos! Revisita as seções acima. 🌱";
     quizFeedback.textContent = msg;
     quizFeedback.style.color = "var(--ink)";
-    quizNext.textContent = "🔄 Recomeçar quiz";
+    quizNext.innerHTML = "🔄 Recomeçar quiz";
     quizProgress.textContent = "Resultado final";
   }
 }
